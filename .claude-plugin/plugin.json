@@ -1,0 +1,18 @@
+{
+  "name": "my-stock-team",
+  "version": "1.0.0",
+  "description": "국내(코스피/코스닥) 주식 리서치 팀 플러그인 — 차트·재무·뉴스·리스크 분석 서브에이전트 4종, 리포트 품질 검증(QA) 에이전트, 리포트를 PPTX/PDF로 내보내는 스킬, 전체 흐름 실행 커맨드를 묶었습니다. 개인투자자 단기 관점.",
+  "author": {
+    "name": "stock-team"
+  },
+  "keywords": [
+    "stock",
+    "research",
+    "korea",
+    "kospi",
+    "kosdaq",
+    "report",
+    "pptx"
+  ],
+  "license": "MIT"
+}

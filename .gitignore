@@ -1,0 +1,27 @@
+# ---- 비밀값 (절대 커밋 금지) ----
+.env
+.env.*
+*.env
+*.key
+*.pem
+secrets.*
+credentials.*
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ---- 생성 산출물 (리포트/차트) ----
+reports/
+*.pptx
+*.pdf
+*.png
+
+# ---- OS / 에디터 ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
